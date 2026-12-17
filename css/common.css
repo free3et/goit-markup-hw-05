@@ -7,6 +7,7 @@
     --gray-700: #434455;
     --gray-500: #8e8f99;
     --white: #ffffff;
+    --gray-50: #fcfcfc;
     --green-500: #31d0aa;
 
     --brand: var(--indigo-500);
@@ -16,6 +17,7 @@
     --text-secondary: var(--gray-500);
     --text-strong: var(--navy-900);
     --surface-base: var(--white);
+    --surface-modal: var(--gray-50);
     --surface-subtle: var(--indigo-50);
     --surface-inverse: var(--navy-900);
     --overlay: var(--navy-900);
