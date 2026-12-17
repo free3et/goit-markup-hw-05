@@ -1,0 +1,125 @@
+:root {
+    --indigo-500: #4d5ae5;
+    --indigo-600: #404bbf;
+    --indigo-100: #e7e9fc;
+    --indigo-50: #f4f4fd;
+    --navy-900: #2e2f42;
+    --gray-700: #434455;
+    --gray-500: #8e8f99;
+    --white: #ffffff;
+    --green-500: #31d0aa;
+
+    --brand: var(--indigo-500);
+    --brand-pressed: var(--indigo-600);
+    --accent-subtle: var(--indigo-100);
+    --text-primary: var(--gray-700);
+    --text-secondary: var(--gray-500);
+    --text-strong: var(--navy-900);
+    --surface-base: var(--white);
+    --surface-subtle: var(--indigo-50);
+    --surface-inverse: var(--navy-900);
+    --overlay: var(--navy-900);
+    --success: var(--green-500);
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: var(--text-primary);
+    background-color: var(--surface-base);
+}
+
+ul,
+ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    display: block;
+}
+
+.container {
+    max-width: 1158px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 120px 0;
+}
+
+/* h2 title */
+.page-title {
+    font-size: 36px;
+    line-height: 1.11;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: var(--navy-900);
+}
+
+/* vertical gap below a section title */
+.section-title {
+    margin-bottom: 72px;
+}
+
+/* h3 title */
+.page-subtitle {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    color: var(--navy-900);
+}
+
+/* vertical gap below an item title */
+.item-title {
+    margin-bottom: 8px;
+    margin-top: 8px;
+}
+
+.logo {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.33;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.logo-part {
+    color: var(--brand);
+}
+
+.sr-only {
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    border: 0;
+    padding: 0;
+    clip: rect(0 0 0 0);
+    clip-path: inset(100%);
+    margin: -1px;
+}
